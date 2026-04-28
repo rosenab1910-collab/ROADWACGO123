@@ -1,0 +1,232 @@
+// Prisma schema for RoadWatch
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  citizen
+  officer
+  admin
+}
+
+enum RoadType {
+  NH
+  SH
+  MDR
+  Village
+}
+
+enum ConditionLabel {
+  Excellent
+  Good
+  Fair
+  Poor
+  Critical
+}
+
+enum ProjectStatus {
+  Completed
+  In_Progress
+  Delayed
+  Not_Started
+}
+
+enum ComplaintStatus {
+  Submitted
+  Acknowledged
+  Assigned
+  In_Progress
+  Resolved
+  Rejected
+}
+
+enum Severity {
+  Low
+  Medium
+  High
+  Critical
+}
+
+enum IssueType {
+  Pothole
+  Waterlogging
+  No_Lighting
+  Missing_Signs
+  Bad_Construction
+  Flooding
+  Overgrown
+  Safety_Hazard
+  Wrong_Design
+  Other
+}
+
+enum EmergencyType {
+  Trauma_Centre
+  Ambulance
+  Police
+  Vehicle_Rescue
+}
+
+enum ChatRole {
+  user
+  assistant
+}
+
+model User {
+  id               String          @id @default(cuid())
+  name             String?
+  email            String          @unique
+  phone            String?
+  avatar           String?
+  role             UserRole        @default(citizen)
+  state            String?
+  district         String?
+  language         String?
+  theme            String?
+  complaintsCount  Int             @default(0)
+  isVerified       Boolean         @default(false)
+  createdAt        DateTime        @default(now())
+  updatedAt        DateTime        @updatedAt
+
+  badges           Badge[]
+  complaints       Complaint[]     @relation("UserComplaints")
+  notifications    Notification[]
+  chatHistories     ChatHistory[]
+}
+
+model Badge {
+  id          String   @id @default(cuid())
+  name        String
+  icon        String
+  description String
+  earnedAt    DateTime @default(now())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Contractor {
+  id                 String   @id @default(cuid())
+  name               String
+  contact            String
+  email              String
+  license            String
+  rating             Float
+  projectsCompleted  Int      @default(0)
+  activeProjects     Int      @default(0)
+  state              String
+  roads              Road[]
+  budgets            Budget[]
+}
+
+model Officer {
+  id                 String   @id @default(cuid())
+  name               String
+  designation        String
+  department         String
+  roadType           RoadType
+  zone               String
+  state              String
+  email              String
+  phone              String
+  resolutionRate     Float
+  avgResolutionDays  Float
+  complaints         Complaint[]
+}
+
+model Road {
+  id                   String           @id @default(cuid())
+  name                 String
+  type                 RoadType
+  state                String
+  district             String
+  lengthKm             Float
+  conditionScore       Float
+  conditionLabel       ConditionLabel
+  lastRepairDate       String
+  nextScheduledRepair  String
+  constructionYear     Int
+  totalLanes           Int
+  coordinatesLat       Float
+  coordinatesLng       Float
+  routeCoordinates     Json
+  conditionHistory     Json
+  issuesCount          Int              @default(0)
+  images               Json
+  tags                 Json
+  contractorId         String?
+  contractor           Contractor?      @relation(fields: [contractorId], references: [id], onDelete: SetNull)
+  budget               Budget?
+  complaints           Complaint[]
+}
+
+model Budget {
+  id                 String        @id @default(cuid())
+  roadId             String        @unique
+  roadName           String
+  state              String
+  district           String
+  contractorId       String?
+  sanctionedAmount   Float
+  spentAmount        Float
+  financialYear      String
+  projectStatus      ProjectStatus
+  dataSource         String
+  lastUpdated        String
+  anomalyFlag        Boolean       @default(false)
+  anomalyReason      String?
+  releases           Json
+  road               Road          @relation(fields: [roadId], references: [id], onDelete: Cascade)
+  contractor         Contractor?   @relation(fields: [contractorId], references: [id], onDelete: SetNull)
+}
+
+model Complaint {
+  id                String            @id @default(cuid())
+  userId            String
+  roadId            String
+  roadName          String
+  roadType          RoadType
+  locationLat       Float
+  locationLng       Float
+  locationAddress   String
+  locationState     String
+  locationDistrict  String
+  issueType         IssueType
+  severity          Severity
+  description       String
+  photos            Json
+  status            ComplaintStatus
+  routedToId        String?
+  timeline          Json
+  createdAt         String
+  resolvedAt        String?
+  resolutionRating  Int?
+  upvotes           Int               @default(0)
+  user              User              @relation("UserComplaints", fields: [userId], references: [id], onDelete: Cascade)
+  road              Road              @relation(fields: [roadId], references: [id], onDelete: Cascade)
+  routedTo          Officer?          @relation(fields: [routedToId], references: [id], onDelete: SetNull)
+}
+
+model Notification {
+  id          String   @id @default(cuid())
+  userId      String
+  title       String
+  message     String
+  isRead      Boolean  @default(false)
+  createdAt   DateTime @default(now())
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model ChatHistory {
+  id          String    @id @default(cuid())
+  userId      String
+  role        ChatRole
+  content     String
+  language    String
+  timestamp   DateTime  @default(now())
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+}

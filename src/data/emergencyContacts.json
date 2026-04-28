@@ -1,0 +1,142 @@
+[
+  {
+    "state": "Andhra Pradesh",
+    "services": [
+      {
+        "id": "ap-trauma-1",
+        "name": "Government General Hospital Trauma Centre",
+        "type": "Trauma Centre",
+        "distance_km": 4.2,
+        "eta_minutes": 14,
+        "phone": "108",
+        "address": "Mahatma Gandhi Rd, Kothapeta, Guntur, Andhra Pradesh 522001",
+        "coordinates": { "lat": 16.3079, "lng": 80.4365 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["trauma", "orthopedics", "surgery"]
+      },
+      {
+        "id": "ap-ambulance-1",
+        "name": "108 Emergency Ambulance - Vijayawada",
+        "type": "Ambulance",
+        "distance_km": 2.8,
+        "eta_minutes": 9,
+        "phone": "108",
+        "address": "MG Road, Vijayawada, Andhra Pradesh 520010",
+        "coordinates": { "lat": 16.5062, "lng": 80.648 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["basic life support", "advanced life support"]
+      },
+      {
+        "id": "ap-police-1",
+        "name": "Andhra Pradesh Police Control Room",
+        "type": "Police",
+        "distance_km": 1.6,
+        "eta_minutes": 6,
+        "phone": "100",
+        "address": "Collectorate Complex, Guntur, Andhra Pradesh 522003",
+        "coordinates": { "lat": 16.3067, "lng": 80.4365 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["accident response", "traffic control"]
+      },
+      {
+        "id": "ap-rescue-1",
+        "name": "Road Rescue Unit - Vijayawada",
+        "type": "Vehicle Rescue",
+        "distance_km": 5.1,
+        "eta_minutes": 18,
+        "phone": "+91-866-2491100",
+        "address": "NH Service Road, Vijayawada, Andhra Pradesh 520007",
+        "coordinates": { "lat": 16.5062, "lng": 80.648 },
+        "is_24_7": true,
+        "is_free": false,
+        "specialization": ["tow", "breakdown recovery"]
+      },
+      {
+        "id": "ap-trauma-2",
+        "name": "SVIMS Trauma Care",
+        "type": "Trauma Centre",
+        "distance_km": 7.9,
+        "eta_minutes": 22,
+        "phone": "+91-877-2287777",
+        "address": "Alipiri Road, Tirupati, Andhra Pradesh 517507",
+        "coordinates": { "lat": 13.6288, "lng": 79.4192 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["emergency care", "trauma", "ICU"]
+      }
+    ]
+  },
+  {
+    "state": "Arunachal Pradesh",
+    "services": [
+      {
+        "id": "ar-trauma-1",
+        "name": "Tomo Riba Institute of Health Trauma Unit",
+        "type": "Trauma Centre",
+        "distance_km": 6.4,
+        "eta_minutes": 19,
+        "phone": "108",
+        "address": "Naharlagun, Itanagar, Arunachal Pradesh 791110",
+        "coordinates": { "lat": 27.1004, "lng": 93.6167 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["trauma", "emergency surgery"]
+      },
+      {
+        "id": "ar-ambulance-1",
+        "name": "108 Ambulance - Itanagar",
+        "type": "Ambulance",
+        "distance_km": 3.1,
+        "eta_minutes": 11,
+        "phone": "108",
+        "address": "Bank Tinali, Itanagar, Arunachal Pradesh 791111",
+        "coordinates": { "lat": 27.0844, "lng": 93.6053 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["basic life support"]
+      },
+      {
+        "id": "ar-police-1",
+        "name": "Arunachal Pradesh Police Control Room",
+        "type": "Police",
+        "distance_km": 2.4,
+        "eta_minutes": 8,
+        "phone": "100",
+        "address": "Police HQ, Itanagar, Arunachal Pradesh 791111",
+        "coordinates": { "lat": 27.0844, "lng": 93.6053 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["traffic control", "incident response"]
+      },
+      {
+        "id": "ar-rescue-1",
+        "name": "Mountain Rescue Support Unit",
+        "type": "Vehicle Rescue",
+        "distance_km": 8.8,
+        "eta_minutes": 30,
+        "phone": "+91-360-2212345",
+        "address": "NH-415, Papum Pare, Arunachal Pradesh 791110",
+        "coordinates": { "lat": 27.0833, "lng": 93.6167 },
+        "is_24_7": true,
+        "is_free": false,
+        "specialization": ["vehicle recovery", "road clearance"]
+      },
+      {
+        "id": "ar-trauma-2",
+        "name": "Bakin Pertin General Hospital",
+        "type": "Trauma Centre",
+        "distance_km": 9.7,
+        "eta_minutes": 26,
+        "phone": "+91-360-2291234",
+        "address": "Pasighat, Arunachal Pradesh 791102",
+        "coordinates": { "lat": 28.0667, "lng": 95.3333 },
+        "is_24_7": true,
+        "is_free": true,
+        "specialization": ["trauma", "orthopedic emergency"]
+      }
+    ]
+  }
+]

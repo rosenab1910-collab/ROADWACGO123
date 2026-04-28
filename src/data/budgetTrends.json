@@ -1,0 +1,14 @@
+[
+  { "month": "2024-04", "sanctioned": 112000000, "spent": 98000000, "utilization": 87.5, "released": 102000000, "pending": 10000000 },
+  { "month": "2024-05", "sanctioned": 118000000, "spent": 100500000, "utilization": 85.17, "released": 107000000, "pending": 11000000 },
+  { "month": "2024-06", "sanctioned": 123000000, "spent": 104400000, "utilization": 84.88, "released": 109500000, "pending": 13500000 },
+  { "month": "2024-07", "sanctioned": 129000000, "spent": 110200000, "utilization": 85.43, "released": 116000000, "pending": 13000000 },
+  { "month": "2024-08", "sanctioned": 136000000, "spent": 116800000, "utilization": 85.88, "released": 123000000, "pending": 13000000 },
+  { "month": "2024-09", "sanctioned": 142000000, "spent": 122500000, "utilization": 86.27, "released": 127000000, "pending": 15000000 },
+  { "month": "2024-10", "sanctioned": 147000000, "spent": 126900000, "utilization": 86.33, "released": 133500000, "pending": 13500000 },
+  { "month": "2024-11", "sanctioned": 153000000, "spent": 133400000, "utilization": 87.19, "released": 139000000, "pending": 14000000 },
+  { "month": "2024-12", "sanctioned": 159000000, "spent": 139700000, "utilization": 87.86, "released": 145500000, "pending": 13500000 },
+  { "month": "2025-01", "sanctioned": 166000000, "spent": 145300000, "utilization": 87.53, "released": 151000000, "pending": 15000000 },
+  { "month": "2025-02", "sanctioned": 172000000, "spent": 151900000, "utilization": 88.31, "released": 156500000, "pending": 15500000 },
+  { "month": "2025-03", "sanctioned": 178000000, "spent": 158200000, "utilization": 88.88, "released": 162000000, "pending": 16000000 }
+]

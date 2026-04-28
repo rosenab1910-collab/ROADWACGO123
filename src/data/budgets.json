@@ -1,0 +1,393 @@
+[
+  {
+    "id": "BUD-2024-001",
+    "road_id": "ROAD-001",
+    "road_name": "NH-48 Delhi Jaipur Stretch",
+    "state": "Rajasthan",
+    "district": "Jaipur",
+    "contractor_id": "CON-101",
+    "sanctioned_amount": 185000000,
+    "spent_amount": 162400000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "PMGSY",
+    "last_updated": "2025-02-18",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-12", "amount": 65000000, "purpose": "Mobilization and earthwork" },
+      { "date": "2024-09-03", "amount": 58000000, "purpose": "Pavement strengthening" },
+      { "date": "2025-01-22", "amount": 39400000, "purpose": "Drainage and markings" }
+    ]
+  },
+  {
+    "id": "BUD-2024-002",
+    "road_id": "ROAD-002",
+    "road_name": "SH-27 Udaipur Bypass",
+    "state": "Rajasthan",
+    "district": "Udaipur",
+    "contractor_id": "CON-102",
+    "sanctioned_amount": 92000000,
+    "spent_amount": 91850000,
+    "financial_year": "2024-25",
+    "project_status": "Completed",
+    "data_source": "State Works Portal",
+    "last_updated": "2025-03-05",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-05-08", "amount": 30000000, "purpose": "Base course and subgrade" },
+      { "date": "2024-08-21", "amount": 32000000, "purpose": "Asphalting and shoulders" },
+      { "date": "2024-12-14", "amount": 29850000, "purpose": "Signage and handover works" }
+    ]
+  },
+  {
+    "id": "BUD-2024-003",
+    "road_id": "ROAD-003",
+    "road_name": "MDR-14 Nagpur Wardha Link",
+    "state": "Maharashtra",
+    "district": "Nagpur",
+    "contractor_id": "CON-103",
+    "sanctioned_amount": 134000000,
+    "spent_amount": 109700000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "National Dashboard",
+    "last_updated": "2025-02-10",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-28", "amount": 50000000, "purpose": "Structure rehabilitation" },
+      { "date": "2024-11-11", "amount": 59700000, "purpose": "Bituminous overlay" }
+    ]
+  },
+  {
+    "id": "BUD-2024-004",
+    "road_id": "ROAD-004",
+    "road_name": "Village Road to Kheda Market",
+    "state": "Gujarat",
+    "district": "Kheda",
+    "contractor_id": "CON-104",
+    "sanctioned_amount": 27500000,
+    "spent_amount": 24150000,
+    "financial_year": "2024-25",
+    "project_status": "Delayed",
+    "data_source": "Block Office MIS",
+    "last_updated": "2025-01-30",
+    "anomaly_flag": true,
+    "anomaly_reason": "Second installment delayed by 63 days due to verification mismatch",
+    "releases": [
+      { "date": "2024-06-02", "amount": 11000000, "purpose": "Granular sub-base works" },
+      { "date": "2024-10-19", "amount": 13150000, "purpose": "Cross drain and culvert repairs" }
+    ]
+  },
+  {
+    "id": "BUD-2024-005",
+    "road_id": "ROAD-005",
+    "road_name": "NH-66 Coastal Connector",
+    "state": "Kerala",
+    "district": "Kollam",
+    "contractor_id": "CON-105",
+    "sanctioned_amount": 248000000,
+    "spent_amount": 201300000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "MoRTH",
+    "last_updated": "2025-02-25",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-09", "amount": 80000000, "purpose": "Land prep and drainage" },
+      { "date": "2024-09-18", "amount": 71200000, "purpose": "Widening and resurfacing" },
+      { "date": "2025-02-03", "amount": 50100000, "purpose": "Retaining walls" }
+    ]
+  },
+  {
+    "id": "BUD-2024-006",
+    "road_id": "ROAD-006",
+    "road_name": "SH-15 Mysuru Ring Road Section",
+    "state": "Karnataka",
+    "district": "Mysuru",
+    "contractor_id": "CON-106",
+    "sanctioned_amount": 78000000,
+    "spent_amount": 78950000,
+    "financial_year": "2024-25",
+    "project_status": "Completed",
+    "data_source": "State Audit Feed",
+    "last_updated": "2025-03-11",
+    "anomaly_flag": true,
+    "anomaly_reason": "Spent amount exceeds sanctioned allocation by 1.2% due to escalation",
+    "releases": [
+      { "date": "2024-05-14", "amount": 26000000, "purpose": "Pavement layers" },
+      { "date": "2024-09-01", "amount": 27000000, "purpose": "Service roads" },
+      { "date": "2025-01-17", "amount": 25950000, "purpose": "Utilities and finishing" }
+    ]
+  },
+  {
+    "id": "BUD-2024-007",
+    "road_id": "ROAD-007",
+    "road_name": "MDR-22 Indore Ujjain Corridor",
+    "state": "Madhya Pradesh",
+    "district": "Indore",
+    "contractor_id": "CON-107",
+    "sanctioned_amount": 156000000,
+    "spent_amount": 113600000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "Treasury Upload",
+    "last_updated": "2025-02-14",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-16", "amount": 60000000, "purpose": "Earthwork and formation" },
+      { "date": "2024-12-05", "amount": 53600000, "purpose": "Pavement and culverts" }
+    ]
+  },
+  {
+    "id": "BUD-2024-008",
+    "road_id": "ROAD-008",
+    "road_name": "NH-44 Bhopal Bypass Repair",
+    "state": "Madhya Pradesh",
+    "district": "Bhopal",
+    "contractor_id": "CON-108",
+    "sanctioned_amount": 61000000,
+    "spent_amount": 47200000,
+    "financial_year": "2024-25",
+    "project_status": "Not Started",
+    "data_source": "State Works Portal",
+    "last_updated": "2025-01-09",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-07-01", "amount": 22000000, "purpose": "Design and surveys" },
+      { "date": "2024-12-22", "amount": 25200000, "purpose": "Pre-construction mobilization" }
+    ]
+  },
+  {
+    "id": "BUD-2024-009",
+    "road_id": "ROAD-009",
+    "road_name": "SH-17 Thane District Road",
+    "state": "Maharashtra",
+    "district": "Thane",
+    "contractor_id": "CON-109",
+    "sanctioned_amount": 99000000,
+    "spent_amount": 84300000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "National Dashboard",
+    "last_updated": "2025-02-28",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-20", "amount": 35000000, "purpose": "Drainage and embankment" },
+      { "date": "2024-10-09", "amount": 49300000, "purpose": "Wearing course works" }
+    ]
+  },
+  {
+    "id": "BUD-2024-010",
+    "road_id": "ROAD-010",
+    "road_name": "Village Approach Road, Guntur",
+    "state": "Andhra Pradesh",
+    "district": "Guntur",
+    "contractor_id": "CON-110",
+    "sanctioned_amount": 18200000,
+    "spent_amount": 17450000,
+    "financial_year": "2024-25",
+    "project_status": "Completed",
+    "data_source": "Block Office MIS",
+    "last_updated": "2025-03-01",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-06-11", "amount": 8000000, "purpose": "Site clearing and base works" },
+      { "date": "2024-11-23", "amount": 9450000, "purpose": "Paving and shoulder improvement" }
+    ]
+  },
+  {
+    "id": "BUD-2024-011",
+    "road_id": "ROAD-011",
+    "road_name": "NH-55 Bhubaneswar Cuttack Expressway Link",
+    "state": "Odisha",
+    "district": "Khordha",
+    "contractor_id": "CON-111",
+    "sanctioned_amount": 212000000,
+    "spent_amount": 176500000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "MoRTH",
+    "last_updated": "2025-02-16",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-14", "amount": 70000000, "purpose": "Median and drainage" },
+      { "date": "2024-09-27", "amount": 65000000, "purpose": "Carriageway works" },
+      { "date": "2025-01-28", "amount": 41500000, "purpose": "Finishing and safety items" }
+    ]
+  },
+  {
+    "id": "BUD-2024-012",
+    "road_id": "ROAD-012",
+    "road_name": "SH-09 Dindigul Service Road",
+    "state": "Tamil Nadu",
+    "district": "Dindigul",
+    "contractor_id": "CON-112",
+    "sanctioned_amount": 54000000,
+    "spent_amount": 40600000,
+    "financial_year": "2024-25",
+    "project_status": "Delayed",
+    "data_source": "Treasury Upload",
+    "last_updated": "2025-01-26",
+    "anomaly_flag": true,
+    "anomaly_reason": "Material price escalation pushed forecast above approved budget",
+    "releases": [
+      { "date": "2024-05-17", "amount": 21000000, "purpose": "Formation and drainage" },
+      { "date": "2024-10-31", "amount": 19600000, "purpose": "Concrete shoulders" }
+    ]
+  },
+  {
+    "id": "BUD-2024-013",
+    "road_id": "ROAD-013",
+    "road_name": "MDR-03 Patna Outer Link",
+    "state": "Bihar",
+    "district": "Patna",
+    "contractor_id": "CON-113",
+    "sanctioned_amount": 69000000,
+    "spent_amount": 52400000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "State Audit Feed",
+    "last_updated": "2025-02-06",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-22", "amount": 25000000, "purpose": "Earthwork and subbase" },
+      { "date": "2024-11-14", "amount": 27400000, "purpose": "Asphalt works" }
+    ]
+  },
+  {
+    "id": "BUD-2024-014",
+    "road_id": "ROAD-014",
+    "road_name": "NH-31 Siliguri Junction Road",
+    "state": "West Bengal",
+    "district": "Darjeeling",
+    "contractor_id": "CON-114",
+    "sanctioned_amount": 121000000,
+    "spent_amount": 118800000,
+    "financial_year": "2024-25",
+    "project_status": "Completed",
+    "data_source": "National Dashboard",
+    "last_updated": "2025-03-09",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-08", "amount": 42000000, "purpose": "Bridge approach repairs" },
+      { "date": "2024-08-16", "amount": 38900000, "purpose": "Pavement and drainage" },
+      { "date": "2025-02-01", "amount": 37700000, "purpose": "Safety audits and finish works" }
+    ]
+  },
+  {
+    "id": "BUD-2024-015",
+    "road_id": "ROAD-015",
+    "road_name": "Village Road to Ranchi Industrial Area",
+    "state": "Jharkhand",
+    "district": "Ranchi",
+    "contractor_id": "CON-115",
+    "sanctioned_amount": 33500000,
+    "spent_amount": 26800000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "Block Office MIS",
+    "last_updated": "2025-02-20",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-06-18", "amount": 15000000, "purpose": "Grading and culverts" },
+      { "date": "2024-12-08", "amount": 11800000, "purpose": "Paving and side drains" }
+    ]
+  },
+  {
+    "id": "BUD-2024-016",
+    "road_id": "ROAD-016",
+    "road_name": "SH-42 Kozhikode Hill Road",
+    "state": "Kerala",
+    "district": "Kozhikode",
+    "contractor_id": "CON-116",
+    "sanctioned_amount": 87000000,
+    "spent_amount": 69900000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "MoRTH",
+    "last_updated": "2025-02-12",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-25", "amount": 30000000, "purpose": "Slope stabilization" },
+      { "date": "2024-10-03", "amount": 39900000, "purpose": "Retaining structures and surfacing" }
+    ]
+  },
+  {
+    "id": "BUD-2024-017",
+    "road_id": "ROAD-017",
+    "road_name": "NH-53 Raipur Corridor Upgrade",
+    "state": "Chhattisgarh",
+    "district": "Raipur",
+    "contractor_id": "CON-117",
+    "sanctioned_amount": 164000000,
+    "spent_amount": 128900000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "State Works Portal",
+    "last_updated": "2025-02-23",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-05-03", "amount": 60000000, "purpose": "Widening and earthwork" },
+      { "date": "2024-11-29", "amount": 68900000, "purpose": "Pavement, median, and markings" }
+    ]
+  },
+  {
+    "id": "BUD-2024-018",
+    "road_id": "ROAD-018",
+    "road_name": "MDR-08 Jodhpur Logistics Road",
+    "state": "Rajasthan",
+    "district": "Jodhpur",
+    "contractor_id": "CON-118",
+    "sanctioned_amount": 46000000,
+    "spent_amount": 33150000,
+    "financial_year": "2024-25",
+    "project_status": "Delayed",
+    "data_source": "Treasury Upload",
+    "last_updated": "2025-01-15",
+    "anomaly_flag": true,
+    "anomaly_reason": "Partial works paused pending utility shifting clearance",
+    "releases": [
+      { "date": "2024-07-08", "amount": 18000000, "purpose": "Formation work" },
+      { "date": "2024-12-19", "amount": 15150000, "purpose": "Drainage and junction improvements" }
+    ]
+  },
+  {
+    "id": "BUD-2024-019",
+    "road_id": "ROAD-019",
+    "road_name": "NH-16 Visakhapatnam Port Access",
+    "state": "Andhra Pradesh",
+    "district": "Visakhapatnam",
+    "contractor_id": "CON-119",
+    "sanctioned_amount": 193000000,
+    "spent_amount": 157200000,
+    "financial_year": "2024-25",
+    "project_status": "In Progress",
+    "data_source": "National Dashboard",
+    "last_updated": "2025-02-27",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-04-10", "amount": 65000000, "purpose": "Junction redesign and land prep" },
+      { "date": "2024-09-22", "amount": 61200000, "purpose": "Pavement and barriers" },
+      { "date": "2025-01-14", "amount": 31100000, "purpose": "Lighting and signage" }
+    ]
+  },
+  {
+    "id": "BUD-2024-020",
+    "road_id": "ROAD-020",
+    "road_name": "Village Connectivity Road, Assam Border Belt",
+    "state": "Assam",
+    "district": "Cachar",
+    "contractor_id": "CON-120",
+    "sanctioned_amount": 22400000,
+    "spent_amount": 20700000,
+    "financial_year": "2024-25",
+    "project_status": "Completed",
+    "data_source": "Block Office MIS",
+    "last_updated": "2025-03-12",
+    "anomaly_flag": false,
+    "releases": [
+      { "date": "2024-05-24", "amount": 9200000, "purpose": "Earthwork and drainage" },
+      { "date": "2024-11-08", "amount": 11500000, "purpose": "Surfacing and guardrails" }
+    ]
+  }
+]

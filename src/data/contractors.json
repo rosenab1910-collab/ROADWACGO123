@@ -1,0 +1,57 @@
+[
+  {
+    "id": "contractor-lt",
+    "name": "Larsen & Toubro Ltd.",
+    "contact": "+91-22-6752-5656",
+    "email": "infra@larsentoubro.com",
+    "license": "NHAI/2024/LT/1188",
+    "rating": 4.8,
+    "projects_completed": 214,
+    "active_projects": 19,
+    "state": "Maharashtra"
+  },
+  {
+    "id": "contractor-hcc",
+    "name": "Hindustan Construction Company Ltd.",
+    "contact": "+91-22-2571-6868",
+    "email": "contact@hccindia.com",
+    "license": "NHAI/2024/HCC/0992",
+    "rating": 4.5,
+    "projects_completed": 178,
+    "active_projects": 14,
+    "state": "Maharashtra"
+  },
+  {
+    "id": "contractor-afcons",
+    "name": "Afcons Infrastructure Ltd.",
+    "contact": "+91-22-3040-4000",
+    "email": "infra@afcons.com",
+    "license": "PWD/MH/2024/AF/1021",
+    "rating": 4.6,
+    "projects_completed": 156,
+    "active_projects": 11,
+    "state": "Maharashtra"
+  },
+  {
+    "id": "contractor-shapoorji",
+    "name": "Shapoorji Pallonji & Co. Pvt. Ltd.",
+    "contact": "+91-22-6656-6789",
+    "email": "info@shapoorji.com",
+    "license": "PWD/GJ/2024/SP/2711",
+    "rating": 4.3,
+    "projects_completed": 130,
+    "active_projects": 8,
+    "state": "Maharashtra"
+  },
+  {
+    "id": "contractor-localworks",
+    "name": "Local Works Contractors",
+    "contact": "+91-612-2233445",
+    "email": "support@localworks.in",
+    "license": "GP/BR/2024/LW/0901",
+    "rating": 3.9,
+    "projects_completed": 74,
+    "active_projects": 5,
+    "state": "Bihar"
+  }
+]

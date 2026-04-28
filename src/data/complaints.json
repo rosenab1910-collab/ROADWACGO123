@@ -1,0 +1,169 @@
+[
+  {
+    "id": "rw-2025-00001",
+    "user_id": "user-001",
+    "road_id": "road-village-001",
+    "road_name": "Gram Panchayat Access Road",
+    "road_type": "Village",
+    "location": {
+      "lat": 25.5941,
+      "lng": 85.1376,
+      "address": "Patna Rural, Bihar 800001",
+      "state": "Bihar",
+      "district": "Patna"
+    },
+    "issue_type": "Pothole",
+    "severity": "Critical",
+    "description": "Multiple deep potholes have developed after repeated flooding and are causing accidents for two-wheelers and school transport.",
+    "photos": ["/images/complaints/complaint-001-1.jpg"],
+    "status": "In Progress",
+    "routed_to": {
+      "id": "panchayat-br-01",
+      "name": "Sanjay Kumar",
+      "designation": "Panchayat Road Officer",
+      "department": "Rural Works Department",
+      "road_type": "Village",
+      "zone": "Patna Rural",
+      "state": "Bihar",
+      "email": "panchayat.patna@bihar.gov.in",
+      "phone": "+91-612-2219001",
+      "resolution_rate": 72,
+      "avg_resolution_days": 28
+    },
+    "timeline": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-02-02T09:15:00Z",
+        "note": "Complaint filed by citizen"
+      },
+      {
+        "status": "Acknowledged",
+        "timestamp": "2026-02-02T12:30:00Z",
+        "officer": "Sanjay Kumar",
+        "note": "Complaint received and queued for inspection"
+      },
+      {
+        "status": "Assigned",
+        "timestamp": "2026-02-03T08:45:00Z",
+        "officer": "Sanjay Kumar",
+        "note": "Assigned to local maintenance team"
+      },
+      {
+        "status": "In Progress",
+        "timestamp": "2026-02-05T10:20:00Z",
+        "officer": "Sanjay Kumar",
+        "note": "Gravel filling and patching started"
+      }
+    ],
+    "created_at": "2026-02-02T09:15:00Z",
+    "upvotes": 148
+  },
+  {
+    "id": "rw-2025-00002",
+    "user_id": "user-002",
+    "road_id": "road-sh-002",
+    "road_name": "NH-Bypass to Mysuru SH Corridor",
+    "road_type": "SH",
+    "location": {
+      "lat": 12.2958,
+      "lng": 76.6394,
+      "address": "Near Mysuru Outer Ring Road, Karnataka 570016",
+      "state": "Karnataka",
+      "district": "Mysuru"
+    },
+    "issue_type": "Waterlogging",
+    "severity": "High",
+    "description": "Water accumulates near the junction every monsoon and vehicles are forced into the opposite lane to pass.",
+    "photos": ["/images/complaints/complaint-002-1.jpg", "/images/complaints/complaint-002-2.jpg"],
+    "status": "Acknowledged",
+    "routed_to": {
+      "id": "pwd-mh-01",
+      "name": "Swapnil Kulkarni",
+      "designation": "Superintending Engineer",
+      "department": "Maharashtra PWD",
+      "road_type": "SH",
+      "zone": "Pune Circle",
+      "state": "Maharashtra",
+      "email": "pwd.pune@maharashtra.gov.in",
+      "phone": "+91-20-2612-7788",
+      "resolution_rate": 83,
+      "avg_resolution_days": 18
+    },
+    "timeline": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-03-01T07:45:00Z",
+        "note": "Complaint filed"
+      },
+      {
+        "status": "Acknowledged",
+        "timestamp": "2026-03-01T10:10:00Z",
+        "officer": "Swapnil Kulkarni",
+        "note": "Drainage inspection scheduled"
+      }
+    ],
+    "created_at": "2026-03-01T07:45:00Z",
+    "upvotes": 94
+  },
+  {
+    "id": "rw-2025-00003",
+    "user_id": "user-003",
+    "road_id": "road-nh-002",
+    "road_name": "NH48 Jaipur Bypass",
+    "road_type": "NH",
+    "location": {
+      "lat": 26.9124,
+      "lng": 75.7873,
+      "address": "Jaipur Bypass, Rajasthan 302013",
+      "state": "Rajasthan",
+      "district": "Jaipur"
+    },
+    "issue_type": "Missing Signs",
+    "severity": "Medium",
+    "description": "Several lane discipline and speed limit boards are missing after the last resurfacing work.",
+    "photos": ["/images/complaints/complaint-003-1.jpg"],
+    "status": "Resolved",
+    "routed_to": {
+      "id": "nhai-west-01",
+      "name": "Meera Nair",
+      "designation": "Project Director",
+      "department": "NHAI",
+      "road_type": "NH",
+      "zone": "West Zone",
+      "state": "Maharashtra",
+      "email": "westzone@nhai.gov.in",
+      "phone": "+91-22-2287-4400",
+      "resolution_rate": 88,
+      "avg_resolution_days": 14
+    },
+    "timeline": [
+      {
+        "status": "Submitted",
+        "timestamp": "2026-01-12T11:30:00Z",
+        "note": "Complaint filed"
+      },
+      {
+        "status": "Acknowledged",
+        "timestamp": "2026-01-12T15:00:00Z",
+        "officer": "Meera Nair",
+        "note": "Inspection task created"
+      },
+      {
+        "status": "Assigned",
+        "timestamp": "2026-01-13T09:20:00Z",
+        "officer": "Meera Nair",
+        "note": "Signs contractor notified"
+      },
+      {
+        "status": "Resolved",
+        "timestamp": "2026-01-18T13:40:00Z",
+        "officer": "Meera Nair",
+        "note": "Signage restored"
+      }
+    ],
+    "created_at": "2026-01-12T11:30:00Z",
+    "resolved_at": "2026-01-18T13:40:00Z",
+    "resolution_rating": 5,
+    "upvotes": 67
+  }
+]

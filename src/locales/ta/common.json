@@ -1,0 +1,26 @@
+{
+  "appName": "RoadWatch",
+  "welcome": "RoadWatch-க்கு வரவேற்கிறோம்",
+  "tagline": "AI மூலம் இயக்கப்படும் இந்தியாவின் சாலை வெளிப்படைத்தன்மை தளம்",
+  "navigation": {
+    "home": "முகப்பு",
+    "roads": "சாலைகள்",
+    "budget": "பட்ஜெட்",
+    "complaints": "புகார்கள்",
+    "emergency": "அவசரம்",
+    "community": "சமூகம்",
+    "dashboard": "டாஷ்போர்டு",
+    "profile": "சுயவிவரம்",
+    "login": "உள்நுழை",
+    "signup": "பதிவு செய்க"
+  },
+  "actions": {
+    "reportIssue": "சிக்கலை அறிவிக்கவும்",
+    "trackBudget": "பட்ஜெட்டை கண்காணிக்கவும்",
+    "requestHelp": "உதவி கேட்கவும்",
+    "viewDetails": "விவரங்களை பார்க்கவும்",
+    "submit": "சமர்ப்பிக்கவும்",
+    "save": "சேமிக்கவும்",
+    "cancel": "ரத்து செய்க"
+  }
+}

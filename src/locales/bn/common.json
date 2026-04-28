@@ -1,0 +1,26 @@
+{
+  "appName": "RoadWatch",
+  "welcome": "RoadWatch-এ স্বাগতম",
+  "tagline": "AI-চালিত ভারতের সড়ক স্বচ্ছতা প্ল্যাটফর্ম",
+  "navigation": {
+    "home": "হোম",
+    "roads": "রাস্তা",
+    "budget": "বাজেট",
+    "complaints": "অভিযোগ",
+    "emergency": "জরুরি",
+    "community": "কমিউনিটি",
+    "dashboard": "ড্যাশবোর্ড",
+    "profile": "প্রোফাইল",
+    "login": "লগইন",
+    "signup": "সাইন আপ"
+  },
+  "actions": {
+    "reportIssue": "সমস্যা জানান",
+    "trackBudget": "বাজেট ট্র্যাক করুন",
+    "requestHelp": "সহায়তা চান",
+    "viewDetails": "বিস্তারিত দেখুন",
+    "submit": "জমা দিন",
+    "save": "সংরক্ষণ করুন",
+    "cancel": "বাতিল করুন"
+  }
+}

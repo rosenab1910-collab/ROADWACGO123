@@ -1,0 +1,26 @@
+{
+  "appName": "RoadWatch",
+  "welcome": "RoadWatch मध्ये आपले स्वागत आहे",
+  "tagline": "AI-चालित भारताचे रस्ते पारदर्शकता व्यासपीठ",
+  "navigation": {
+    "home": "मुख्यपृष्ठ",
+    "roads": "रस्ते",
+    "budget": "अर्थसंकल्प",
+    "complaints": "तक्रारी",
+    "emergency": "आपत्कालीन",
+    "community": "समुदाय",
+    "dashboard": "डॅशबोर्ड",
+    "profile": "प्रोफाइल",
+    "login": "लॉगिन",
+    "signup": "साइन अप"
+  },
+  "actions": {
+    "reportIssue": "समस्या नोंदवा",
+    "trackBudget": "अर्थसंकल्प ट्रॅक करा",
+    "requestHelp": "मदत मागा",
+    "viewDetails": "तपशील पहा",
+    "submit": "सबमिट करा",
+    "save": "जतन करा",
+    "cancel": "रद्द करा"
+  }
+}

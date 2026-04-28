@@ -1,0 +1,33 @@
+{
+  "name": "RoadWatch — Road Transparency Platform",
+  "short_name": "RoadWatch",
+  "description": "Monitor roads, track budgets, report issues, get emergency help",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#00C896",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "government", "navigation"],
+  "shortcuts": [
+    {
+      "name": "Emergency SOS",
+      "url": "/emergency"
+    },
+    {
+      "name": "Report Issue",
+      "url": "/complaints"
+    },
+    {
+      "name": "Track Budget",
+      "url": "/budget"
+    }
+  ]
+}

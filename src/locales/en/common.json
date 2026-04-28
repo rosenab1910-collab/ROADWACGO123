@@ -1,0 +1,26 @@
+{
+  "appName": "RoadWatch",
+  "welcome": "Welcome to RoadWatch",
+  "tagline": "India's road transparency platform powered by AI",
+  "navigation": {
+    "home": "Home",
+    "roads": "Roads",
+    "budget": "Budget",
+    "complaints": "Complaints",
+    "emergency": "Emergency",
+    "community": "Community",
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "login": "Login",
+    "signup": "Sign Up"
+  },
+  "actions": {
+    "reportIssue": "Report Issue",
+    "trackBudget": "Track Budget",
+    "requestHelp": "Request Help",
+    "viewDetails": "View Details",
+    "submit": "Submit",
+    "save": "Save",
+    "cancel": "Cancel"
+  }
+}
